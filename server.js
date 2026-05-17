@@ -28,7 +28,7 @@ const PORT = 5000;
 const schedules = [];
 
 // Endpoint to receive schedule data from React
-app.post('/api/schedule', (req, res) => {
+app.post(['/', '/api/schedule'], (req, res) => {
     const { time, email, message } = req.body;
 
     // 1. Validate the incoming data

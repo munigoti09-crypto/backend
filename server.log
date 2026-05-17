@@ -1,0 +1,16 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+Server is running on port 5000
+New schedule added: {
+  id: '1779027838382',
+  time: '12:00',
+  email: 'test@example.com',
+  message: 'test root',
+  isSent: false
+}
+New schedule added: {
+  id: '1779027838400',
+  time: '12:01',
+  email: 'test@example.com',
+  message: 'test api',
+  isSent: false
+}
